@@ -1,0 +1,1 @@
+ARMOR exception approval test
